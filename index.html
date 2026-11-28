@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مدبّر — إدارة أموالك بذكاء</title>
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-top">
+                <div class="brand">
+                    <div class="brand-mark">
+                        <i class="fa-solid fa-coins"></i>
+                    </div>
+                    <div class="brand-text">
+                        <h2>مدبّر</h2>
+                        <p>إدارة أموالك بذكاء</p>
+                    </div>
+                </div>
+
+                <nav class="menu">
+                    <a href="#" class="menu-item is-active">
+                        <i class="fa-solid fa-house"></i>
+                        <span>الرئيسية</span>
+                    </a>
+                    <a href="#" class="menu-item">
+                        <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                        <span>المعاملات</span>
+                    </a>
+                    <a href="#" class="menu-item">
+                        <i class="fa-solid fa-chart-pie"></i>
+                        <span>التقارير</span>
+                    </a>
+                    <a href="#" class="menu-item">
+                        <i class="fa-solid fa-wallet"></i>
+                        <span>المحفظة</span>
+                    </a>
+                    <a href="#" class="menu-item">
+                        <i class="fa-solid fa-gear"></i>
+                        <span>الإعدادات</span>
+                    </a>
+                </nav>
+            </div>
+
+            <div class="sidebar-bottom">
+                <div class="status">
+                    <span class="status-dot"></span>
+                    <span>متصل الآن</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main -->
+        <main class="main">
+
+            <!-- Topbar -->
+            <header class="topbar">
+                <div class="brand brand--mobile">
+                    <div class="brand-mark">
+                        <i class="fa-solid fa-coins"></i>
+                    </div>
+                    <div class="brand-text">
+                        <h2>مدبّر</h2>
+                    </div>
+                </div>
+
+                <div class="topbar-actions">
+                    <button class="icon-btn" aria-label="بحث">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                    <button class="icon-btn icon-btn--bell" aria-label="إشعارات">
+                        <i class="fa-solid fa-bell"></i>
+                        <span class="badge">2</span>
+                    </button>
+
+                    <div class="user">
+                        <div class="user-text">
+                            <h3>سيف أسامة</h3>
+                            <p>حساب مميز</p>
+                        </div>
+                        <div class="user-avatar">
+                            <img src="../hero-img-CYauTLx2.png" alt="صورة المستخدم">
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Page heading -->
+            <div class="page-head">
+                <div>
+                    <h1>نظرة عامة</h1>
+                    <p>ملخص سريع لحركة أموالك هذا الشهر</p>
+                </div>
+            </div>
+
+            <!-- Stat cards -->
+            <section class="stats">
+                <article class="stat">
+                    <p class="stat-label">الرصيد الحالي</p>
+                    <h3 class="stat-value">8,450 <span>جنية</span></h3>
+                    <p class="stat-change is-up">
+                        <i class="fa-solid fa-arrow-up"></i>
+                        +2.5%
+                        <span class="stat-note">عن الشهر الماضي</span>
+                    </p>
+                </article>
+
+                <article class="stat">
+                    <p class="stat-label">الدخل الشهري</p>
+                    <h3 class="stat-value">12,300 <span>جنية</span></h3>
+                    <p class="stat-change is-up">
+                        <i class="fa-solid fa-arrow-up"></i>
+                        +5.1%
+                        <span class="stat-note">عن الشهر الماضي</span>
+                    </p>
+                </article>
+
+                <article class="stat">
+                    <p class="stat-label">المصروفات</p>
+                    <h3 class="stat-value">3,850 <span>جنية</span></h3>
+                    <p class="stat-change is-down">
+                        <i class="fa-solid fa-arrow-down"></i>
+                        -1.2%
+                        <span class="stat-note">عن الشهر الماضي</span>
+                    </p>
+                </article>
+            </section>
+
+            <!-- أضف ده جوه <main> بعد </section> بتاع .stats -->
+
+<div class="content-grid">
+
+    <!-- Transactions -->
+    <section class="panel">
+        <div class="panel-head">
+            <div>
+                <h2>المعاملات الأخيرة</h2>
+                <p>آخر 5 عمليات على حسابك</p>
+            </div>
+            <a href="#" class="panel-link">عرض الكل</a>
+        </div>
+
+        <ul class="tx-list">
+            <li class="tx">
+                <div class="tx-icon tx-in">
+                    <i class="fa-solid fa-arrow-down"></i>
+                </div>
+                <div class="tx-info">
+                    <h3>راتب شهري</h3>
+                    <p>اليوم · 10:24 ص</p>
+                </div>
+                <span class="tx-amount tx-amount-in">+ 12,000 ج</span>
+            </li>
+
+            <li class="tx">
+                <div class="tx-icon tx-out">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+                <div class="tx-info">
+                    <h3>سوبر ماركت</h3>
+                    <p>أمس · 8:15 م</p>
+                </div>
+                <span class="tx-amount tx-amount-out">- 340 ج</span>
+            </li>
+
+            <li class="tx">
+                <div class="tx-icon tx-out">
+                    <i class="fa-solid fa-mug-hot"></i>
+                </div>
+                <div class="tx-info">
+                    <h3>مقهى</h3>
+                    <p>أمس · 6:40 م</p>
+                </div>
+                <span class="tx-amount tx-amount-out">- 75 ج</span>
+            </li>
+
+            <li class="tx">
+                <div class="tx-icon tx-in">
+                    <i class="fa-solid fa-arrow-down"></i>
+                </div>
+                <div class="tx-info">
+                    <h3>تحويل من صديق</h3>
+                    <p>قبل يومين · 3:12 م</p>
+                </div>
+                <span class="tx-amount tx-amount-in">+ 500 ج</span>
+            </li>
+
+            <li class="tx">
+                <div class="tx-icon tx-out">
+                    <i class="fa-solid fa-bolt"></i>
+                </div>
+                <div class="tx-info">
+                    <h3>فاتورة كهرباء</h3>
+                    <p>قبل 3 أيام · 11:00 ص</p>
+                </div>
+                <span class="tx-amount tx-amount-out">- 220 ج</span>
+            </li>
+        </ul>
+    </section>
+
+    <!-- Spending breakdown -->
+    <section class="panel">
+        <div class="panel-head">
+            <div>
+                <h2>توزيع المصروفات</h2>
+                <p>نسبة كل فئة من إجمالي الشهر</p>
+            </div>
+        </div>
+
+        <div class="breakdown">
+            <div class="breakdown-item">
+                <div class="breakdown-top">
+                    <span class="breakdown-name">طعام وشراب</span>
+                    <span class="breakdown-pct">38%</span>
+                </div>
+                <div class="bar"><span style="width: 38%; background: #2F6BFF;"></span></div>
+                <p class="breakdown-amount">1,460 ج</p>
+            </div>
+
+            <div class="breakdown-item">
+                <div class="breakdown-top">
+                    <span class="breakdown-name">مواصلات</span>
+                    <span class="breakdown-pct">22%</span>
+                </div>
+                <div class="bar"><span style="width: 22%; background: #7C5CFF;"></span></div>
+                <p class="breakdown-amount">845 ج</p>
+            </div>
+
+            <div class="breakdown-item">
+                <div class="breakdown-top">
+                    <span class="breakdown-name">فواتير</span>
+                    <span class="breakdown-pct">18%</span>
+                </div>
+                <div class="bar"><span style="width: 18%; background: #F59E0B;"></span></div>
+                <p class="breakdown-amount">690 ج</p>
+            </div>
+
+            <div class="breakdown-item">
+                <div class="breakdown-top">
+                    <span class="breakdown-name">ترفيه</span>
+                    <span class="breakdown-pct">12%</span>
+                </div>
+                <div class="bar"><span style="width: 12%; background: #E5484D;"></span></div>
+                <p class="breakdown-amount">460 ج</p>
+            </div>
+
+            <div class="breakdown-item">
+                <div class="breakdown-top">
+                    <span class="breakdown-name">أخرى</span>
+                    <span class="breakdown-pct">10%</span>
+                </div>
+                <div class="bar"><span style="width: 10%; background: #8A93A1;"></span></div>
+                <p class="breakdown-amount">395 ج</p>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+        </main>
+    </div>
+
+</body>
+</html>
